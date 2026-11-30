@@ -436,3 +436,5 @@ p{margin:0}
 .meme--festa video{aspect-ratio:4/5;border-color:var(--marrom);box-shadow:0 8px 0 var(--marrom);background:var(--pessego)}
 .meme--festa figcaption,.meme--festa figcaption a{color:var(--marrom)}
 @media (max-width:800px){.venda-fim__caixa{grid-template-columns:1fr}.meme--festa{max-width:260px}}
+/* menu: link do Kit Canva também no celular */
+@media (max-width:700px){.menu{gap:16px}.menu a.menu__kit{display:inline;font-size:15px;letter-spacing:.08em}}
