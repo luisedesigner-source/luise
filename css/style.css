@@ -438,3 +438,11 @@ p{margin:0}
 @media (max-width:800px){.venda-fim__caixa{grid-template-columns:1fr}.meme--festa{max-width:260px}}
 /* menu: link do Kit Canva também no celular */
 @media (max-width:700px){.menu{gap:16px}.menu a.menu__kit{display:inline;font-size:15px;letter-spacing:.08em}}
+/* kit canva: meme adesivo no topo */
+.venda-hero__arte{position:relative}
+.meme--hero{position:absolute;left:-28px;bottom:-56px;width:clamp(150px,34%,210px);transform:rotate(-6deg);z-index:2}
+.meme--hero video{aspect-ratio:1;border:3px solid var(--marrom);box-shadow:0 6px 0 var(--marrom);background:var(--pessego)}
+.meme--hero figcaption{width:max-content;background:var(--creme);color:var(--marrom);border:2px solid var(--marrom);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;align-self:flex-start}
+.meme--hero figcaption a{color:var(--marrom-2);font-weight:400;font-size:11px}
+@media (max-width:900px){.venda-hero__arte{margin-bottom:56px}.meme--hero{left:-6px}}
+@media (max-width:700px){.meme--hero{width:140px;bottom:-64px}.meme--hero figcaption{font-size:12px;padding:3px 10px}}
