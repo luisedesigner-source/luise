@@ -424,3 +424,9 @@ p{margin:0}
   .barra-cta span{font-size:14px;line-height:1.2}.barra-cta b{display:block;font-family:var(--t);font-size:20px;text-transform:uppercase}
   .barra-cta .btn{min-height:48px;padding:12px 20px}
 }
+.dor-meme{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:40px;align-items:center}
+.meme{margin:0;display:flex;flex-direction:column;gap:10px;transform:rotate(-2deg)}
+.meme video{width:100%;aspect-ratio:1;object-fit:cover;border-radius:24px;border:3px solid var(--creme);background:var(--marrom-2);box-shadow:0 8px 0 var(--coral)}
+.meme figcaption{font-size:14px;line-height:1.4;color:var(--pessego)}
+.meme figcaption a{color:var(--pessego);font-size:12px;margin-left:4px}
+@media (max-width:700px){.dor-meme{grid-template-columns:1fr;gap:28px}.meme{max-width:280px}}
