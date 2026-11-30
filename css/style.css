@@ -315,3 +315,9 @@ p{margin:0}
   .faixa--1 .faixa__trilho{font-size:24px}.faixa--2 .faixa__trilho{font-size:28px}
   .rodape .wrap{flex-direction:column;text-align:center}
 }
+/* carrossel horizontal nas páginas de projeto */
+.galeria figure{min-width:0}
+.carrossel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:var(--marrom) var(--pessego)}
+.carrossel img{flex:0 0 calc((100% - 32px) / 3.25);width:calc((100% - 32px) / 3.25);scroll-snap-align:start;border-radius:20px}
+.carrossel:focus-visible{outline:3px solid var(--coral);outline-offset:4px;border-radius:20px}
+@media (max-width:700px){.carrossel{gap:10px}.carrossel img{flex-basis:80%;width:80%;border-radius:16px}}
