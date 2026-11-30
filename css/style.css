@@ -321,3 +321,9 @@ p{margin:0}
 .carrossel img{flex:0 0 calc((100% - 32px) / 3.25);width:calc((100% - 32px) / 3.25);scroll-snap-align:start;border-radius:20px}
 .carrossel:focus-visible{outline:3px solid var(--coral);outline-offset:4px;border-radius:20px}
 @media (max-width:700px){.carrossel{gap:10px}.carrossel img{flex-basis:80%;width:80%;border-radius:16px}}
+/* kit canva: bloco de passos dentro da galeria */
+.kit-passos{background:var(--areia);border-radius:36px;padding:clamp(24px,4vw,44px);gap:24px}
+.kit-passos .passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.kit-passos .passo{border-bottom:0;padding-bottom:0;flex-direction:column;gap:14px}
+.kit-passos .passo span{color:var(--marrom)}
+@media (max-width:800px){.kit-passos .passos{grid-template-columns:1fr}}
